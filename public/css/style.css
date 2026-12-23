@@ -2099,10 +2099,21 @@ main > section#terms {
   }
 }
 
-.footer__vara-logo {
-  display: block;
+.footer__vara-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
   flex-shrink: 0;
-  line-height: 0;
+  color: inherit;
+  text-decoration: none;
+}
+.footer__vara-site {
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+.footer__vara-stack:hover .footer__vara-site {
+  text-decoration: underline;
 }
 .footer__vara-img {
   display: block;
@@ -2112,7 +2123,7 @@ main > section#terms {
   border-radius: 50%;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
-.footer__vara-logo:hover .footer__vara-img {
+.footer__vara-stack:hover .footer__vara-img {
   transform: scale(1.05);
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
 }
@@ -2912,6 +2923,11 @@ body.modal-open {
     transform: none;
     flex: 1 1 100%;
   }
+  /* Vara credit centred below the Misty Hut block */
+  .footer--compact .footer__vara-stack {
+    order: 1;
+    width: 100%;
+  }
 }
 
 /* Tablet portrait / large phones */
@@ -3001,10 +3017,6 @@ body.modal-open {
   .footer__wrap--grid .footer__col--brand { display: flex; flex-direction: column; align-items: center; }
   .footer__wrap--grid .footer__links { text-align: center; }
   .footer__wrap--grid .footer__contact { text-align: center; margin-left: 0; }
-  .footer__vara-logo {
-    position: relative;
-    top: 53px;
-  }
   .footer__vara {
     order: 1;
     justify-content: center;
@@ -3450,10 +3462,6 @@ body.modal-open {
   .directions__map-wrap {
     min-height: 240px;
     border-radius: 0.85rem;
-  }
-
-  .footer__vara-logo {
-    top: 0;
   }
 
   .form__row--split-labels .form__group label[for="bookRoomAdults"],
